@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Markdown Lens",
   "version": "1.2",
-  "description": "A lightweight viewer to render Markdown files beautifully.",
+  "description": "One-click Markdown rendering for local files. Transforms raw .md and .markdown files into beautifully formatted documents.",
   "permissions": ["activeTab", "scripting"],
   "action": {
     "default_title": "Render Markdown",
