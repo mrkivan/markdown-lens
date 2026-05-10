@@ -1,4 +1,7 @@
 (function() {
+  // Only activate on Markdown files
+  if (!window.location.href.match(/\.(md|markdown)$/i)) return;
+
   // 1. Prevent double rendering if script runs multiple times
   if (document.getElementById('markdown-lens-container')) return;
 
